@@ -1,3 +1,0 @@
-robot.in
-jdsk
-dsjknd
